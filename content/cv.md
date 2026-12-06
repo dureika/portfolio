@@ -1,10 +1,10 @@
 ---
 credits: []
 title: Andrei Dureika
-description: artifex / curator / programmator interretialis
+description: artist / curator 
 seo:
   title: ""
-  description: artifex / curator
+  description: artist / curator
 ---
 
 - ### 1971
