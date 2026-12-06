@@ -45,41 +45,4 @@ Selected Exhibitions
   *  “Timeline”, Gallery “Ў”, Minsk, Belarus  
   *  “-o-l-o-g-y”, project space “Amstel 41”, Amsterdam, The Netherlands  
   *  “MY2012”, Gallery Design Union, Minsk, Belarus and “Starter”, Warsaw, Poland  
-* 2011      “Open City”, Festival of art in public spaces, Lublin, Poland   
-* 2010      “Who's afraid of the Museum?”, Museum “Hof van Busleyden”, Mechelen, Belgium  
-*               “Alla Gloria Militar\!”, Gallery “Aircraft”, Bratislava, Slovakia   
-*               “The wall is alive”, Gallery “Leonhard Ruethmueller Contemporary Art”, Basel, Switzerland  
-* 2009      “The Simple Art of Parody”, MOCA Taipei, Taiwan  
-*               “Your Favorites”, Gallery „Leonhard Ruethmueller Contemporary Art”, Basel, Switzerland   
-*               “A Spires Embers”, Center of Arts “Mystetskyi Arsenal”, Kyiv, Ukraine  
-* 2008      “Good-By“, Art place “Für Fortgeschrittene”, Berlin, Germany and Gallery “Podzemka”, Minsk, Belarus   
-*               “Belarusian Perspectives”, Gallery “Arsenal”, Bialystok, Poland  
-*               “RCS”, Han Ji Yun Contemporary Art Space, Beijing, China  
-*               “Your Favorites”, Gallery “Bereznitsky”, Berlin, Germany  
-*               "[Semantic dislocations: artistic translations](http://www.bereznitsky-gallery.com/cms/website.php?id=/de/index/exhibitions/semanticdislocations.htm)”, Gallery “Bereznitsky”, Berlin, Germany  
-* 2007      “Revision”, Gallery “Bereznitsky”, Berlin, Germany and Kyiv, Ukraine   
-*               “Art Arsenal”, Arsenal, Kyiv, Ukraine   
-*               “Revision”, Gallery „Boccara”, New York, USA  
-* 2006      “Co-operative experience”, Gallery “Halle 6”, Dusseldorf, Germany  
-*                Gallery “40”, Dusseldorf, Germany  
-*               “Actual Belarusian Art”, Centre Contemporary Art, Moscow, Russia  
-* 2005      “All about Düsseldorf...”, Gallery “White Box”, Munich, Germany  
-*               “Revision”, BBK Kunstforum, Dusseldorf, Germany  
-* 2001      “Dach+-=Дах”, Gallery in Künstlerhaus Tacheles, Berlin, Germany  
-* 2000      “New Art of Belarus”, Centre of Contemporary Art “Ujazdowski Castle”, Warsaw, Poland  
-* 1999      “Expending Space”, Centre of Polish Sculpture, Oronsko, Poland  
-*               “Minsk Understandings”, former factory of cigarettes “Garbaty”, Berlin, Germany  
-* 1998      “All have gone and come back again“, Künstlerhaus Boswil, Switzerland  
-*               “6+6“, Gallery “Amfilada”, Szczecin, Poland    
-*               “Belarusian Avant-Garde“, Gallery “Amfilada”, Szczecin, Poland  
-*               “In-formation 98”, Art place “Salianye Sklady”, Vitebsk, Belarus  
-* 1997      “II international triennial of graphic art”, „Art Gallery”, Bitola, Macedonia  
-*               “Todesschaft”, Gallery “Sixth Line”, Minsk, Belarus  
-*               “Text“, Belarusian Academy of Arts, Minsk, Belarus   
-* 1995      “The House of People’s Friendship”, Belarusian Union of Friendship, Minsk, Belarus  
-* 1994      “Liebschaft”, Republican Gallery of Artists Union, Palace of Arts, Minsk, Belarus    
-*               “My Friends” action, Republican Gallery of Artists Union, Palace of Arts, Minsk, Belarus    
-* 1993      “Exhibition of Polish Artists Union in Belarus”, Gallery “New Castle”, Grodno, Belarus  
-* 1992      “Lessons of bad art”, Gallery “Ark”, Palace of Art, Minsk, Belarus                            
-*               “New Wild”, Oriental Arts Centre Ltd, Hongkong, China  
-* 1991      “The Dutch Architect”, performance, Glebov Art College, Minsk, Belarus                    
+                    
