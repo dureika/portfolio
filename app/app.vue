@@ -51,7 +51,7 @@ const curColorClass = computed(() => {
 
 <template>
   <div class="app-wrap">
-    <NavMenu :projects="sortedProjects" :events="sortedEvents :publications=[]" />
+    <NavMenu :projects="sortedProjects" :events="sortedEvents :publications="[]" />
     <main>
       <NuxtPage :class="curColorClass"/>
     </main>
