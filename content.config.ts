@@ -40,12 +40,17 @@ export const collections = {
       ...baseEntrySchema,
     }),
   }),
+  events: defineCollection({
+    type: 'page',
+    source: 'publications/*.md',
+    schema: z.object({
+      date: z.date(),
+      ...baseEntrySchema,
+    }),
+  })
   pages: defineCollection({
     type: 'page',
     source: '*.md',
     schema: z.object({...baseEntrySchema}),
   }),
 }
-// .editor({ hidden: true })
-// export default defineContentConfig({
-// })
