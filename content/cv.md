@@ -17,32 +17,29 @@ seo:
   -  “Screams of the Silenced”, The Grey Space in the Middle, The Hague, The Netherlands  
   -  “6 1⁄2 Wochen. Cultprotest.me", Museum Folkwang, Essen, Germany  
   -  “Expired. Belarus Art of Resistance”, UltraSuperNew Galleries, Tokio, Japan  
-- 2020  “Touchable Distance”, Gallery “Ў”, Minsk, Belarus  
+- ## 2020  “Touchable Distance”, Gallery “Ў”, Minsk, Belarus  
   -  “Belarus // Art of Resistance”, Arti et Amicitiae, Amsterdam, The Netherlands  
   -  “Trash Art Cache”, festival “Art Prospect”, Minsk Belarus  
   -  “Locus”, Kunstraum Garagentor, Dusseldorf, Germany  
   -   “Theft and Destruction”. Arsenal Gallery. Bialystok, Poland    
-- 2019      “¿Libros-objeto, objetos-libro?”, “Desván Blanco” espacio cultural, Santa Cruz de Tenerife, Spain  
-- 2018       “Zbor in progress”, Gallery “Ў”, Minsk, Belarus  
+- ## 2019      “¿Libros-objeto, objetos-libro?”, “Desván Blanco” espacio cultural, Santa Cruz de Tenerife, Spain  
+- ## 2018       “Zbor in progress”, Gallery “Ў”, Minsk, Belarus  
   - “Pra\_\_bel”, Gallery “Krynki”, Krynki, Poland  
-- 2017      “White-Red-White Ones. Contemporary Belarusian Art”, Centre Of Contemporary Art, Torun, Polen  
+- ## 2017      “White-Red-White Ones. Contemporary Belarusian Art”, Centre Of Contemporary Art, Torun, Polen  
   -  “Space of diffusion”, Georgian National Museum Tbilisi History Museum, Tbilisi, Georgia  
   -  “Space of diffusion”, Contemporary Art Space, Batumi, Georgia   
-- 2016      “Zbor. Belarus Art Movenment”, Izolyatsia, Platform for Cultural Initiatives, Kyiv, Ukraine  
-- 2015      “Art Prospect” festival, “Prospectus”, Novorossiyskaya Street, Sankt Petersburg, Russia  
+- ## 2016      “Zbor. Belarus Art Movenment”, Izolyatsia, Platform for Cultural Initiatives, Kyiv, Ukraine  
+- ## 2015      “Art Prospect” festival, “Prospectus”, Novorossiyskaya Street, Sankt Petersburg, Russia  
   -  “Revision”, Izolyatsia, Platform for Cultural Initiatives, Kyiv, Ukraine  
   -  “Space of diffusion. The modern art of Belarus”. National Centre for Contemporary Arts. Kaliningrad, Russia  
   -  “Zbiór / Zbor. Constructing an archive”. Arsenal Gallery. Bialystok, Poland  
-- 2014      “SuMa SuMarum. 6 Linth”, Centery Contemporary Art, Misk, Belarus  
+- ## 2014      “SuMa SuMarum. 6 Linth”, Centery Contemporary Art, Misk, Belarus  
   -  “Intermezzo in der Schwanenhöfen”, Gallery Hölz, Dusseldorf, Germany  
-- 2013      “Art Beat Brut”, Kultur-Bahnhof Gerresheim, Dusseldorf, Germany  
-- 2012      “Abioginesis”, “d-52” space for contemporary art, Dusseldorf, Germany  
+- ## 2013      “Art Beat Brut”, Kultur-Bahnhof Gerresheim, Dusseldorf, Germany  
+- ## 2012      “Abioginesis”, “d-52” space for contemporary art, Dusseldorf, Germany  
   -   “Certain Time”, Gallery “Ў”, Minsk, Belarus  
   -  “The palace complex”, Gomel Palace and Park Ensemble, Gomel, Belarus  
   -  “Zero Radius”, Plant “Horizont”, Minsk, Belarus  
   -  “Timeline”, Gallery “Ў”, Minsk, Belarus  
   -  “-o-l-o-g-y”, project space “Amstel 41”, Amsterdam, The Netherlands  
-  -  “MY2012”, Gallery Design Union, Minsk, Belarus and “Starter”, Warsaw, Poland  
-                    
-
-                    
+  -  “MY2012”, Gallery Design Union, Minsk, Belarus and “Starter”, Warsaw, Poland 
