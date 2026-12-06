@@ -54,3 +54,4 @@ Born in Grodno, Belarus, in 1971, attended the Minsk Art School from 1987 to 199
   -  “-o-l-o-g-y”, project space “Amstel 41”, Amsterdam, The Netherlands  
   -  “MY2012”, Gallery Design Union, Minsk, Belarus and “Starter”, Warsaw, Poland
 - ### DDDD
+  - sablist
