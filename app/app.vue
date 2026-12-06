@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import type { ProjectsCollectionItem, EventsCollectionItem } from '@nuxt/content'
+import type { ProjectsCollectionItem, EventsCollectionItem, PublicationsCollectionItem } from '@nuxt/content'
 const route = useRoute()
 const { data: projects } = await useAsyncData<ProjectsCollectionItem[]>(
   'all-projects',
@@ -9,6 +9,7 @@ const { data: events } = await useAsyncData<EventsCollectionItem[]>(
   'all-events',
   () => queryCollection('events').all()
 )
+const sortedPublications = computed<PublicationsCollectionItem[]>(() => ([]))
 const sortedProjects = computed<ProjectsCollectionItem[]>(() => projects.value ?? [])
 const sortedEvents = computed<EventsCollectionItem[]>(() => {
   const toTimestamp = (value?: string): number => {
@@ -51,7 +52,7 @@ const curColorClass = computed(() => {
 
 <template>
   <div class="app-wrap">
-    <NavMenu :projects="sortedProjects" :events="sortedEvents :publications="[]" />
+    <NavMenu :projects="sortedProjects" :events="sortedEvents" :publications="sortedPublications" />
     <main>
       <NuxtPage :class="curColorClass"/>
     </main>
