@@ -7,13 +7,13 @@ seo:
   description: artist / curator
 ---
 
-- artist, curator, archivist, author of texts and lectures on contemporary art.   
+- ## artist, curator, archivist, author of texts and lectures on contemporary art.   
    Born in Grodno, Belarus, in 1971, attended the Minsk Art School from 1987 to 1991 and then the Belarusian State Academy of Arts from 1991 to 1992\. In 2004, graduated in the Düsseldorf Academy of Arts. Was a member of the art group Revision from 2004 to 2021\. Over the course of 10 years, I published a monthly bulletin Pra\_\_Bel on Belarusian art abroad and collaborated with Belarusian media outlets such as pARTisan, Mastatstva, Reform.by, Budzma, Chrysalis Mag. Currently, a member of the expert council of the ZBOR / KALEKTAR.org resource, collecting archives of contemporary Belarusian art. The result of archival and research activities spanning 25 years of the country’s independence was a number of major exhibitions in which he acted as a curator and organiser, including "ZBOR: Movement of Belarusian Art" at the Izolyatsia Foundation in Kiev in 2016, "ZBOR in Progress" at the "Ў" gallery in Minsk in 2018, „Open City / War Art” Festival of Art in Public Space in Lublin and "Every Day: Art, Solidarity, Resistance" at the Mystetskyi Arsenal in Kiev in 2021\. Over the past two years, have participated in five Ukrainian projects. Since 1998, living and working in Düsseldorf, Germany  
 - 
 
-Selected Exhibitions
+### Selected Exhibitions
 
-- 2021 “Кожны дзень”, Gallery “Ў”, Mystetskyi Arsenal, Kyiv, Ukraine  
+- ## 2021 “Кожны дзень”, Gallery “Ў”, Mystetskyi Arsenal, Kyiv, Ukraine  
   -  “Screams of the Silenced”, The Grey Space in the Middle, The Hague, The Netherlands  
   -  “6 1⁄2 Wochen. Cultprotest.me", Museum Folkwang, Essen, Germany  
   -  “Expired. Belarus Art of Resistance”, UltraSuperNew Galleries, Tokio, Japan  
