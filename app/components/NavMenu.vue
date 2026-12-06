@@ -1,9 +1,10 @@
 <script setup lang="ts">
-import type { ProjectsCollectionItem, EventsCollectionItem } from '@nuxt/content'
+import type { ProjectsCollectionItem, EventsCollectionItem, PublicationsCollectionItems } from '@nuxt/content'
 
 const { projects, events } = defineProps<{
   projects: ProjectsCollectionItem[]
   events: EventsCollectionItem[]
+  publications: PublicationsCollectionItems[]
 }>()
 
 const route = useRoute()
@@ -102,16 +103,16 @@ const scrollToStickyHeader = async (event: MouseEvent) => {
         class="ac-2"/>
       <div class="sticky-header ac-3">
         <button
-          v-if="events.length > 0"
+          v-if="publications.length > 0"
           class="toggle-events"
           @mousedown="(e) => { isEventsOpen = !isEventsOpen; scrollToStickyHeader(e) }">
           Publications
         </button>
       </div>
       <NavMenuItem
-        v-for="event in events"
-        :key="event.path"
-        :item="event"
+        v-for="publication in publications"
+        :key="publication.path"
+        :item="publication"
         class="ac-3" />
     </nav>
   </div>
