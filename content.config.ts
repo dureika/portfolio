@@ -47,7 +47,7 @@ export const collections = {
       date: z.date(),
       ...baseEntrySchema,
     }),
-  })
+  }),
   pages: defineCollection({
     type: 'page',
     source: '*.md',
