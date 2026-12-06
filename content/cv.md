@@ -7,7 +7,7 @@ seo:
   description: artifex / curator
 ---
 
-- ### 1972
+- ### 1971
   - Urbs Lorem, Terra
 - ###
   - Vivit et operatur in Amstelodamo, NL
@@ -132,32 +132,9 @@ seo:
 - ### 1994
   - Galeria Unionis Artificum, Urbs M., BY, *Liebschaft*
 
-## Festivals
 
-- ### 2020
-  - *De Re (In)digestionum* Festival Artis, Amstelodamum, NL.
-- ### 2017
-  - *Festival Cinematum Diversorum et Experimentorum*, Lutetia, FR (iudex)
-  - *Virtualitates et Realitates*, RIXC Art Science Festival (II Open Fields), Urbs R., LV
-  - *WRO 2017* Biennale Mediartis, *Systemata Drafta*, Urbs Wr., PL
-- ### 2003
-  - I Transchina Festival Video Artis, Beijing et al., CN
-  - *Art in General* V Marathon Annua Video, Novum Eboracum, USA
-- ### 2002
-  - *Zona Video*, I Biennale Internationalis Video Artis, Tel Aviv, IL
-  - *Hafenlichtspiele:* Iter Europaeum Mediaticum, Ueckerplatz, Dusseldorpii, DE
-  - I Rotterdam V.H.S. Festival, Het Wilde Weten, Rotterdamum, NL
-- ### 2001
-  - *WRO 01* Biennale Mediartis, Urbs Wr., PL
-  - *transmediale.01* festival internationale mediatico (praesentatio de nova arte), Berolinum, DE
-- ### 2000
-  - *Socialis Mutinatio*, vespera socialis et culturalis cum video et musica, Stadsteatern, Holmia, SE
-  - *Projectiones*, festival internationalis video et pelliculae experimentalis, Urbs M., BY
-- ### 1999
-  - XVII World Wide Video Festival, Amstelodamum, NL
-- ### 1997
-  - *Ostranenie 97* Forum Internationale Mediorum Electronicorum, Dessavia, DE
-  - *WRO 97* Biennale Mediartis, Urbs Wr., PL
+
+
 
 ## Selected Publications
 
